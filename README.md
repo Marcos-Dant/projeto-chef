@@ -38,30 +38,30 @@ Certifique-se de que o aplicativo do Ollama está aberto e rodando em segundo pl
 ### 2. Rodando o Backend (Python)
 Abra um terminal, navegue até a pasta raiz do projeto clonado e inicie o servidor local:
 
-# Entre na pasta do backend
+### Entre na pasta do backend
 cd backend
 
-# Crie e ative o ambiente virtual (Mac/Linux)
+### Crie e ative o ambiente virtual (Mac/Linux)
 python3 -m venv venv
 source venv/bin/activate
 
-# Instale as dependências necessárias
+### Instale as dependências necessárias
 pip install fastapi uvicorn ollama
 
-# Inicie o servidor da API
+### Inicie o servidor da API
 python3 main.py
 
 
 ### 3. Rodando o Frontend (Angular)
 Abra um novo terminal (mantendo o terminal do backend rodando intocado), navegue até a pasta do frontend e inicie a interface de usuário:
 
-# A partir da raiz do projeto, entre na pasta do frontend
+### A partir da raiz do projeto, entre na pasta do frontend
 cd frontend
 
-# Instale as dependências do Node
+### Instale as dependências do Node
 npm install
 
-# Inicie a aplicação Angular
+### Inicie a aplicação Angular
 ng serve
 
 
