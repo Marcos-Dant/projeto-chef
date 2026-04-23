@@ -1,0 +1,205 @@
+
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.cabecalho {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cabecalho h1 {
+  font-size: 3rem;
+  margin: 0;
+  color: #ff6b6b; 
+}
+
+.cabecalho p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+
+.card-interativo, .card-receita {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+
+.input-grupo {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-grupo input {
+  flex: 1;
+  padding: 15px;
+  border: 2px solid #ecf0f1;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: 0.3s;
+}
+
+.input-grupo input:focus {
+  outline: none;
+  border-color: #ff6b6b;
+}
+
+.btn-add {
+  padding: 0 25px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-add:hover {
+  background: #1a252f;
+  transform: translateY(-2px);
+}
+
+
+.lista-ingredientes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 40px;
+}
+
+.tag {
+  background: #ffeaa7;
+  color: #d35400;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.vazio {
+  color: #bdc3c7;
+  font-style: italic;
+  margin: 0;
+}
+
+
+.acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+.btn-gerar {
+  flex: 4;
+  padding: 16px;
+  background: #10ac84; 
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-gerar:not(:disabled):hover {
+  background: #0e8c6b;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(16, 172, 132, 0.4);
+}
+
+.btn-limpar {
+  flex: 1;
+  background: #ff7675;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-limpar:not(:disabled):hover {
+  background: #d63031;
+  transform: translateY(-3px);
+}
+
+
+.card-receita h2 {
+  color: #d35400;
+  margin-top: 0;
+}
+
+.tempo-badge {
+  display: inline-block;
+  background: #ecf0f1;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+}
+
+.passos ul {
+  list-style: none;
+  padding: 0;
+}
+
+.passos li {
+  background: #f8f9fa;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border-left: 4px solid #10ac84;
+}
+
+.check {
+  color: #10ac84;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.dica-chef {
+  margin-top: 25px;
+  background: #fff3cd;
+  padding: 15px;
+  border-radius: 8px;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}
+
+
+.animar-entrada {
+  animation: fadeIn 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pulsar {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}

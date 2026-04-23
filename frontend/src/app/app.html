@@ -1,0 +1,62 @@
+<div class="container">
+  <header class="cabecalho">
+    <h1>Chef IA </h1>
+    <p>Transforme o que sobrou na geladeira em uma obra-prima!</p>
+  </header>
+
+  <div class="card-interativo">
+    <div class="input-grupo">
+      <input 
+        type="text" 
+        [(ngModel)]="ingredienteAtual" 
+        (keyup.enter)="adicionar()" 
+        placeholder="Ex: Frango, Tomate, Creme de leite..."
+      >
+      <button class="btn-add" (click)="adicionar()">Adicionar</button>
+    </div>
+
+    <div class="lista-ingredientes">
+      <span class="tag" *ngFor="let ing of listaIngredientes">
+        {{ ing }}
+      </span>
+      <p class="vazio" *ngIf="listaIngredientes.length === 0">
+        Nenhum ingrediente adicionado ainda.
+      </p>
+    </div>
+
+    <div class="acoes">
+      <button 
+        class="btn-gerar" 
+        (click)="gerar()" 
+        [disabled]="listaIngredientes.length === 0 || carregando">
+        <span *ngIf="!carregando">Sugerir Receita Mágica ✨</span>
+        <span *ngIf="carregando" class="pulsar">O Chef está pensando... 🍳</span>
+      </button>
+
+      <button 
+        class="btn-limpar" 
+        (click)="limparTudo()" 
+        [disabled]="listaIngredientes.length === 0 && !receita">
+        🗑️
+      </button>
+    </div>
+  </div>
+
+  <div class="card-receita animar-entrada" *ngIf="receita">
+    <h2>{{ receita.nome }}</h2>
+    <div class="tempo-badge">⏱️ {{ receita.tempo }}</div>
+    
+    <div class="passos">
+      <h3>Modo de Preparo:</h3>
+      <ul>
+        <li *ngFor="let passo of receita.passos">
+          <span class="check">✓</span> {{ passo }}
+        </li>
+      </ul>
+    </div>
+
+    <div class="dica-chef">
+      <strong>💡 Dica do Chef:</strong> {{ receita.dica }}
+    </div>
+  </div>
+</div>
