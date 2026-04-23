@@ -43,7 +43,7 @@ async def gerar_receita(dados: dict):
     
     except Exception as e:
         return {
-            "nome": "Deu um errinho na IA 😅", 
+            "nome": "Deu um errinho na IA", 
             "tempo": "-", 
             "passos": [f"A IA tentou responder, mas o formato falhou. Detalhe: {str(e)}", "Tente clicar no botão novamente!"], 
             "dica": "Modelos locais às vezes formatam o texto de jeito estranho."
